@@ -13,3 +13,9 @@
 * model_any - any valid model id
 * model_ide - a subset of model ids defined in .ide files (default.ide)
 * gxt_key - a lookup key referencing a piece of text in GXT table
+
+## Enumerated Types
+* Start with a capital letter, e.g. PedType
+
+## Class Types
+* Start with a capital letter, e.g. Player or CarGenerator

@@ -1,4 +1,4 @@
-## Built-in Types
+## Base Types
 
 * int
 * float

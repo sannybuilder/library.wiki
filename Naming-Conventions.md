@@ -1,5 +1,5 @@
 
-* `self` is the first parameter, usually a variable, that is the handle of the class entity (e.g. a char, car or player handle)
+* `self` is the parameter (normally the first one, but in exceptional cases can be out of order), usually a variable, that is the handle of the class entity (e.g. a char, car or player handle)
 * `state` is a boolean argument in a command that enables or disables something
 * `handle` is the last parameter in the constructor commands that stores the result
 * If the command has a parameter that is a handle of another class (`Car`/`Char`/`Blip`/`Pickup`, etc) and there are no other handle parameters, we call this parameter `handle: <className>`
